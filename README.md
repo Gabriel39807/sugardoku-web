@@ -1,20 +1,22 @@
 <div align="center">
 
-<img src="assets/gomi.webp" width="170" alt="Gomi, la mascota de Sugardoku" />
+<img src="portada/hero.webp" width="100%" alt="Sugardoku: un Sudoku que enseña a jugar. Muy pronto en Google Play" />
 
-# Sugardoku
-
-### Un Sudoku que enseña a jugar
-
-Tableros clasificados por el razonamiento que exigen, una academia de técnicas y una campaña por mundos de dulce.
-
-**[Web oficial](https://gabriel39807.github.io/sugardoku-web/)** · **[Privacidad](https://gabriel39807.github.io/sugardoku-web/privacy.html)** · **[Términos](https://gabriel39807.github.io/sugardoku-web/terms.html)**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Estado](https://img.shields.io/badge/Google%20Play-en%20preparaci%C3%B3n-ff4fa0)
+<a href="https://gabriel39807.github.io/sugardoku-web/"><img src="portada/btn-web.webp" width="220" alt="Web oficial" /></a>
+<a href="https://gabriel39807.github.io/sugardoku-web/privacy.html"><img src="portada/btn-privacidad.webp" width="220" alt="Privacidad" /></a>
+<a href="https://gabriel39807.github.io/sugardoku-web/terms.html"><img src="portada/btn-terminos.webp" width="220" alt="Términos" /></a>
 
 </div>
+
+<br />
+
+### Contar casillas vacías no dice lo difícil que es un Sudoku
+
+Lo que importa es **qué hay que razonar** para resolverlo. Cada tablero de Sugardoku está clasificado por eso, y la academia te enseña justo lo que vas a necesitar para subir de nivel.
+
+<img src="portada/retos.webp" width="100%" alt="Seis retos: Fácil (candidato único), Intermedio (pares y tríos), Difícil (pares señaladores), Experto (X-Wing y Swordfish), Malvado (XY-Wing y cadenas) y Mítico (cadenas y Nishio)" />
+
+<br />
 
 <p align="center">
   <img src="capturas/partida.png" width="23%" alt="Una partida en curso" />
@@ -23,26 +25,20 @@ Tableros clasificados por el razonamiento que exigen, una academia de técnicas 
   <img src="capturas/estilo.png" width="23%" alt="Personalización" />
 </p>
 
-## Qué trae
+<br />
 
-| Parte | Lo que hay |
-|---|---|
-| **Campaña** | 875 niveles en 10 mundos, con tableros de varios tamaños y jefes |
-| **Academia** | 65 técnicas, desde *Naked Single*, con demostración y práctica |
-| **Partidas libres** | Miles de tableros en seis dificultades |
-| **Cada día** | Desafío diario, rachas, misiones y ruleta |
-| **Cada semana** | Eventos con cuatro modos y cofres por medallas |
-| **A tu gusto** | Avatares, marcos, fondos y temas |
-| **Idiomas** | Español, inglés y portugués |
+<img src="portada/mundos.webp" width="100%" alt="Campaña: 10 mundos y 875 niveles" />
 
-## La idea detrás
+<br />
 
-Contar casillas vacías no dice lo difícil que es un Sudoku: lo que importa es **qué hay que razonar** para resolverlo. Por eso cada tablero se clasifica con un resolutor que juega como una persona, y la academia enseña justo esas técnicas.
+<img src="portada/extras.webp" width="100%" alt="Academia de 65 técnicas, desafío diario, eventos semanales, personalización, pistas y notas, en español, inglés y portugués" />
 
-## Sobre este repositorio
+<br />
 
-Aquí vive la web pública del juego. El código fuente es privado.
+<div align="center">
 
-Hecho por [Gabriel Santiago Pico Santos](https://github.com/Gabriel39807) en Duitama, Boyacá, Colombia.
+**Hecho por [Gabriel Santiago Pico Santos](https://github.com/Gabriel39807) en Duitama, Boyacá, Colombia**
 
-© 2026. Todos los derechos reservados: el nombre, el arte y las capturas no se pueden reutilizar sin permiso.
+<sub>Aquí vive la web pública del juego; el código fuente es privado.<br />© 2026. Todos los derechos reservados: el nombre, el arte y las capturas no se pueden reutilizar sin permiso.</sub>
+
+</div>
