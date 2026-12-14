@@ -25,7 +25,7 @@ Tableros clasificados por el razonamiento que exigen, una academia de técnicas 
 
 ## Qué trae
 
-| | |
+| Parte | Lo que hay |
 |---|---|
 | **Campaña** | 875 niveles en 10 mundos, con tableros de varios tamaños y jefes |
 | **Academia** | 65 técnicas, desde *Naked Single*, con demostración y práctica |
